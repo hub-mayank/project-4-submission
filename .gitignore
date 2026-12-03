@@ -4,3 +4,5 @@ __pycache__/
 venv/
 extracted_images/
 .DS_Store
+.env
+chroma_db/

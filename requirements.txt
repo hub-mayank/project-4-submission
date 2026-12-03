@@ -2,3 +2,7 @@ pypdf>=6.0.0
 pillow>=11.0.0
 pytesseract>=0.3.13
 pymupdf>=1.24.0
+python-dotenv
+langchain-text-splitters
+langchain-google-genai
+langchain-chroma
